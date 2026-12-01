@@ -99,7 +99,7 @@ var PackRules = map[string]PackRule{
 		Sopath: []string{`assets/libjiagu.so`},
 		Soname: []string{`libjiagu.so`, `libjgdtc.so`, `libjgdtc_a64.so`, `libjgdtc_art.so`, `libjgdtc_x64.so`, `libjgdtc_x86.so`, `libjiagu.so`, `libjiagu_a64.so`, `libjiagu_art.so`, `libjiagu_ls.so`, `libjiagu_x64.so`, `libjiagu_x86.so`, `libprotectClass.so`, `libSafeManageService.so`},
 		Other: []string{`assets/.appkey`},
-		Soregex: []string{`libjiagu\_...\.so`, `libjgdtc\_...\.so`},
+		Soregex: []string{`libjiagu\_...\.so`, `libjgdtc\_...\.so`, `libjiagu_sdk_.*\.so`},
 		Jclass: []string{},
 	},
 	`APKProtect`: {

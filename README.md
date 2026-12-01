@@ -1,6 +1,6 @@
 # ApkCheckPack
 
-**APK 加固检测工具** — 检测 Android APK 的加固特征、第三方 SDK、安全检测和硬编码信息
+**APK 加固检测工具** — 检测 Android APK/AAR 的加固特征、第三方 SDK、安全检测和硬编码信息
 
 ## 功能特性
 
@@ -27,7 +27,7 @@ ApkCheckPack.exe -f <APK文件路径或文件夹>
 
 | 参数 | 默认 | 说明 |
 |------|------|------|
-| `-f` | 必填 | APK 文件路径或文件夹路径 |
+| `-f` | 必填 | APK/AAR 文件路径或文件夹路径 |
 | `-root` | true | 检测 ROOT 特征 |
 | `-emu` | true | 检测模拟器特征 |
 | `-debug` | true | 检测反调试特征 |
@@ -41,7 +41,7 @@ ApkCheckPack.exe -f <APK文件路径或文件夹>
 ### 示例
 
 ```bash
-# 扫描单个 APK
+# 扫描单个 APK/AAR
 ApkCheckPack.exe -f test.apk
 
 # 扫描文件夹

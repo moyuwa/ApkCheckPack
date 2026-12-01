@@ -1,6 +1,6 @@
 # ApkCheckPack
 
-**APK Protection Detection Tool** — Detect Android APK protection features, third-party SDKs, security checks, and hardcoded information
+**APK Protection Detection Tool** — Detect Android APK/AAR protection features, third-party SDKs, security checks, and hardcoded information
 
 ## Features
 
@@ -27,7 +27,7 @@ ApkCheckPack.exe -f <APK file path or folder>
 
 | Parameter | Default | Description |
 |-----------|---------|-------------|
-| `-f` | required | APK file path or folder path |
+| `-f` | required | APK/AAR file path or folder path |
 | `-root` | true | Detect ROOT features |
 | `-emu` | true | Detect emulator features |
 | `-debug` | true | Detect anti-debugging features |
@@ -41,7 +41,7 @@ ApkCheckPack.exe -f <APK file path or folder>
 ### Examples
 
 ```bash
-# Scan single APK
+# Scan single APK/AAR
 ApkCheckPack.exe -f test.apk
 
 # Scan folder
